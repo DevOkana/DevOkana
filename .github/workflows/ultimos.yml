@@ -1,0 +1,31 @@
+name: Últimos trabajos
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: ultimos
+
+jobs:
+  dibujar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Dibujar las imágenes
+        run: python3 -I .github/ultimos/ultimos.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Guardar si algo ha cambiado
+        run: |
+          git add img/ultimos.svg img/ultimos-movil.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Actualizar los últimos trabajos'
+          git pull --rebase origin main
+          git push

@@ -59,6 +59,10 @@ En mis pruebas, retomar una conversación baja de unos 23 segundos a menos de 6.
 
 </details>
 
+<p align="center">
+  <a href="https://github.com/DevOkana?tab=repositories"><picture><source media="(max-width: 767px)" srcset="img/ultimos-movil.svg"><img src="img/ultimos.svg" width="860" alt="Últimos trabajos en mis repositorios públicos. Se actualiza cada día."></picture></a>
+</p>
+
 ## Lo que hay en el rack
 
 <p align="center">
@@ -66,5 +70,5 @@ En mis pruebas, retomar una conversación baja de unos 23 segundos a menos de 6.
 </p>
 
 <p align="center">
-  <img src="img/letrero.svg" width="860" alt="Letrero LED: Software Developer | Python · C · SQL | Backend &amp; Automation | Linux · Docker | OT Cybersecurity Pulsa para escribirme.">
+  <a href="mailto:figueredojesus@outlook.es"><picture><source media="(max-width: 767px)" srcset="img/letrero-movil.svg?v=1798626591"><img src="img/letrero.svg?v=1798626591" width="860" alt="Letrero LED: Software Developer. Python · C · SQL. Backend &amp; Automation. Linux · Docker. OT Cybersecurity. Pulsa para escribirme."></picture></a>
 </p>
