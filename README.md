@@ -66,5 +66,5 @@ En mis pruebas, retomar una conversación baja de unos 23 segundos a menos de 6.
 </p>
 
 <p align="center">
-  <a href="mailto:figueredojesus@outlook.es"><picture><source media="(max-width: 767px)" srcset="img/letrero-movil.svg"><img src="img/letrero.svg" width="860" alt="Letrero LED: Busco puesto: backend y automatización. En remoto o en Pontevedra. Pulsa para escribirme."></picture></a>
+  <img src="img/letrero.svg" width="860" alt="Letrero LED: Software Developer | Python · C · SQL | Backend &amp; Automation | Linux · Docker | OT Cybersecurity Pulsa para escribirme.">
 </p>
