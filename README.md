@@ -19,8 +19,8 @@
 ## Recién salido de la impresora
 
 <p align="center">
-  <a href="https://github.com/DevOkana/llama-swap"><img src="img/fulcro.svg" width="49%" alt="Fulcro: reparte modelos de IA local entre varias GPU. Go y Svelte"></a>
   <a href="https://github.com/DevOkana/gitbridge"><img src="img/gitbridge.svg" width="49%" alt="GitBridge: copia GitHub a un Forgejo propio, con issues y pull requests. Python y Git"></a>
+  <a href="https://github.com/DevOkana/llama-swap"><img src="img/fulcro.svg" width="49%" alt="Fulcro, mi fork de llama-swap: reparte modelos de IA entre varias GPU. Go y Svelte"></a>
   <a href="https://github.com/DevOkana/CalendarIA"><img src="img/calendaria.svg" width="49%" alt="CalendarIA: mi semana planificada con IA en menos de 5 minutos. Python y Gemini"></a>
   <a href="https://github.com/DevOkana/BatteryTapo"><img src="img/batterytapo.svg" width="49%" alt="BatteryTapo: cuida la batería del portátil con un enchufe inteligente. Python"></a>
   <a href="https://github.com/DevOkana/Herramienta-de-Ejecucion-y-Comparacion-de-Sentencias-SQL"><img src="img/comparador-sql.svg" width="49%" alt="Comparador SQL: ejecuta un .sql y compara cada resultado. Python y MySQL"></a>
@@ -28,12 +28,14 @@
 </p>
 
 <details>
-<summary><b>Qué tiene Fulcro por dentro</b></summary>
+<summary><b>Fulcro: qué es de llama-swap y qué he añadido</b></summary>
 <br>
 
-Es mi versión ampliada del proyecto libre [llama-swap](https://github.com/mostlygeek/llama-swap), con más de 300 commits propios. Decide en qué GPU va cada modelo, los descarga y gestiona desde la web y puede guardar el contexto de cada conversación.
+Es un fork. El proyecto original es [llama-swap](https://github.com/mostlygeek/llama-swap), de Benson Wong, con licencia MIT. Sobre él he sumado más de 300 commits propios.
 
-**En mis pruebas, retomar una conversación baja de unos 23 segundos a menos de 6.**
+Fulcro decide en qué GPU va cada modelo, los descarga y gestiona desde la web y puede guardar el contexto de cada conversación.
+
+En mis pruebas, retomar una conversación baja de unos 23 segundos a menos de 6.
 
 </details>
 
