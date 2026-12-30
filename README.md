@@ -1,60 +1,67 @@
-![Jesús Figueredo, desarrollador de software: backend y automatización. Python, C, SQL, Linux y Docker](portada.jpg)
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="img/mesa-quieta.jpg">
+    <img src="img/mesa.webp" width="860" alt="Jesús Figueredo, desarrollador de software, sobre todo backend y automatización. Una mesa de trabajo en 3D donde una impresora fabrica una pieza y un brazo robot la coloca en el estante.">
+  </picture>
+</p>
 
-# Hola, soy Jesús
+<p align="center">
+  <b>Me gusta quitar trabajo repetitivo de en medio. A ser posible, el mío.</b><br>
+  Python, C y SQL. Estudio Ingeniería Informática en la UNED y en 2026 he trabajado en ciberseguridad OT.
+</p>
 
-Desarrollo software con Python, C y SQL, sobre todo backend, automatización e integración de sistemas. En 2026 he trabajado en ciberseguridad OT y estudio Ingeniería Informática en la UNED.
+<p align="center">
+  <a href="https://www.linkedin.com/in/jes%C3%BAs-figueredo/"><b>LinkedIn</b></a> &nbsp;|&nbsp;
+  <a href="mailto:figueredojesus@outlook.es"><b>Correo</b></a> &nbsp;|&nbsp;
+  <a href="https://x.com/Figueredo_Jesu"><b>X</b></a>
+</p>
 
-Me gusta quitar trabajo repetitivo de en medio. A ser posible, el mío.
+## Recién salido de la impresora
 
-**[LinkedIn](https://www.linkedin.com/in/jes%C3%BAs-figueredo/)** | **[Correo](mailto:figueredojesus@outlook.es)** | **[X](https://x.com/Figueredo_Jesu)**
-
-## Proyectos destacados
-
-### [Fulcro](https://github.com/DevOkana/llama-swap)
-
-Mi versión ampliada del proyecto libre [llama-swap](https://github.com/mostlygeek/llama-swap). Reparte modelos de IA local entre varias GPU, los descarga y gestiona desde la web y puede guardar el contexto de cada conversación. En mis pruebas, retomar una baja de unos 23 segundos a menos de 6.
-
-`Go` `Svelte` `API REST`
-
-### [GitBridge](https://github.com/DevOkana/gitbridge)
-
-Copia de forma continua los repositorios de GitHub a un servidor Forgejo propio, con sus issues y pull requests. En GitHub solo lee, nunca escribe, y no necesita más que Python y Git.
-
-`Python` `Git` `systemd`
-
-### [CalendarIA](https://github.com/DevOkana/CalendarIA)
-
-Genera con IA un plan de estudio y trabajo y lo lleva a Google Calendar. Lo que antes planificaba a mano cada domingo tarda menos de 5 minutos.
-
-`Python` `Gemini` `Google Calendar`
+<p align="center">
+  <a href="https://github.com/DevOkana/llama-swap"><img src="img/fulcro.svg" width="49%" alt="Fulcro: reparte modelos de IA local entre varias GPU. Go y Svelte"></a>
+  <a href="https://github.com/DevOkana/gitbridge"><img src="img/gitbridge.svg" width="49%" alt="GitBridge: copia GitHub a un Forgejo propio, con issues y pull requests. Python y Git"></a>
+  <a href="https://github.com/DevOkana/CalendarIA"><img src="img/calendaria.svg" width="49%" alt="CalendarIA: mi semana planificada con IA en menos de 5 minutos. Python y Gemini"></a>
+  <a href="https://github.com/DevOkana/BatteryTapo"><img src="img/batterytapo.svg" width="49%" alt="BatteryTapo: cuida la batería del portátil con un enchufe inteligente. Python"></a>
+  <a href="https://github.com/DevOkana/Herramienta-de-Ejecucion-y-Comparacion-de-Sentencias-SQL"><img src="img/comparador-sql.svg" width="49%" alt="Comparador SQL: ejecuta un .sql y compara cada resultado. Python y MySQL"></a>
+  <a href="https://github.com/DevOkana/Monitor-de-Calidad-del-Aire-con-ESP32"><img src="img/monitor-aire.svg" width="49%" alt="Monitor de aire: mide temperatura, humedad, presión y gases. C++ y ESP32"></a>
+</p>
 
 <details>
-<summary><b>Más proyectos</b></summary>
+<summary><b>Qué tiene Fulcro por dentro</b></summary>
 <br>
 
-| Proyecto | Qué hace | Con qué |
-|---|---|---|
-| [BatteryTapo](https://github.com/DevOkana/BatteryTapo) | Cuida la batería del portátil con un enchufe inteligente | Python |
-| [Comparador SQL](https://github.com/DevOkana/Herramienta-de-Ejecucion-y-Comparacion-de-Sentencias-SQL) | Ejecuta un `.sql` y compara cada resultado con el esperado | Python, MySQL |
-| [Monitor de calidad del aire](https://github.com/DevOkana/Monitor-de-Calidad-del-Aire-con-ESP32) | Mide temperatura, humedad, presión y gases | C++, ESP32 |
-| [Web Hurtworld](https://github.com/DevOkana/Web-Hurtworld) | Registro y acceso para un servidor de juego con 40 jugadores | PHP, jQuery |
-| [Tienda de libros](https://github.com/DevOkana/Tienda-Libros) | Práctica de escritorio para gestionar libros | Java, Spring Boot |
-| [Automatización con Python](https://github.com/DevOkana/Automation_with_python) | Ordena archivos y reúne las imágenes del equipo | Python |
+Es mi versión ampliada del proyecto libre [llama-swap](https://github.com/mostlygeek/llama-swap), con más de 300 commits propios. Decide en qué GPU va cada modelo, los descarga y gestiona desde la web y puede guardar el contexto de cada conversación.
+
+**En mis pruebas, retomar una conversación baja de unos 23 segundos a menos de 6.**
 
 </details>
 
-## En proyectos de otros
+<details>
+<summary><b>Mi código en proyectos de otros</b></summary>
+<br>
 
 - [pvpc_energy](https://github.com/yinyang17/pvpc_energy/pull/26): mejora aceptada en esta integración de Home Assistant, para espaciar los reintentos y conservar la sesión.
 - [aiopvpc](https://github.com/azogue/aiopvpc/pull/90): propuesta abierta para no tener que actualizar a mano los festivos de la tarifa eléctrica.
 
-## Con qué trabajo
+</details>
 
-| Área | Qué uso |
-|---|---|
-| **Lenguajes** | Python, C, C++, SQL, Java, TypeScript, Go, PHP |
-| **Sistemas y redes** | Linux, Docker, Proxmox, Traefik, WireGuard, MikroTik |
-| **Hardware e IoT** | ESP32, sensores, MQTT, Home Assistant, impresión 3D |
-| **IA** | Modelos de lenguaje en local, agentes, integración por API |
+<details>
+<summary><b>Más piezas del estante</b></summary>
+<br>
 
-Busco un puesto de desarrollo de software, backend o automatización, en Pontevedra y alrededores o en remoto. Si te encaja, [escríbeme](mailto:figueredojesus@outlook.es).
+- [Web Hurtworld](https://github.com/DevOkana/Web-Hurtworld): registro y acceso para un servidor de juego con 40 jugadores, en PHP.
+- [Tienda de libros](https://github.com/DevOkana/Tienda-Libros): práctica de escritorio con Java y Spring Boot.
+- [Automatización con Python](https://github.com/DevOkana/Automation_with_python): ordena archivos y reúne las imágenes del equipo.
+
+</details>
+
+## Lo que hay en el rack
+
+<p align="center">
+  <img src="img/rack.svg" width="860" alt="Lenguajes: Python, C, C++, SQL, Java, TypeScript, Go y PHP. Sistemas: Linux, Docker, Proxmox, Traefik, WireGuard, MikroTik, Git y SQLite. IoT, IA y web: ESP32, Home Assistant, Blender, modelos de lenguaje, agentes, Angular, Spring y Svelte.">
+</p>
+
+<p align="center">
+  <a href="mailto:figueredojesus@outlook.es"><img src="img/letrero.svg" width="860" alt="Letrero LED: busco puesto de backend y automatización, en remoto o en Pontevedra. Pulsa para escribirme."></a>
+</p>
