@@ -7,7 +7,8 @@
 
 <p align="center">
   <b>Me gusta quitar trabajo repetitivo de en medio. A ser posible, el mío.</b><br>
-  Python, C y SQL. Estudio Ingeniería Informática en la UNED y en 2026 he trabajado en ciberseguridad OT.
+  Python, C y SQL. Estudio Ingeniería Informática en la UNED y en 2026 he trabajado en ciberseguridad OT.<br>
+  Busco puesto de backend o automatización, en remoto o en Pontevedra.
 </p>
 
 <p align="center">
@@ -19,12 +20,12 @@
 ## Recién salido de la impresora
 
 <p align="center">
-  <a href="https://github.com/DevOkana/gitbridge"><img src="img/gitbridge.svg" width="49%" alt="GitBridge: copia GitHub a un Forgejo propio, con issues y pull requests. Python y Git"></a>
-  <a href="https://github.com/DevOkana/llama-swap"><img src="img/fulcro.svg" width="49%" alt="Fulcro, mi fork de llama-swap: reparte modelos de IA entre varias GPU. Go y Svelte"></a>
-  <a href="https://github.com/DevOkana/CalendarIA"><img src="img/calendaria.svg" width="49%" alt="CalendarIA: mi semana planificada con IA en menos de 5 minutos. Python y Gemini"></a>
-  <a href="https://github.com/DevOkana/BatteryTapo"><img src="img/batterytapo.svg" width="49%" alt="BatteryTapo: cuida la batería del portátil con un enchufe inteligente. Python"></a>
-  <a href="https://github.com/DevOkana/Herramienta-de-Ejecucion-y-Comparacion-de-Sentencias-SQL"><img src="img/comparador-sql.svg" width="49%" alt="Comparador SQL: ejecuta un .sql y compara cada resultado. Python y MySQL"></a>
-  <a href="https://github.com/DevOkana/Monitor-de-Calidad-del-Aire-con-ESP32"><img src="img/monitor-aire.svg" width="49%" alt="Monitor de aire: mide temperatura, humedad, presión y gases. C++ y ESP32"></a>
+  <a href="https://github.com/DevOkana/gitbridge"><img src="img/gitbridge.svg" width="325" alt="GitBridge: copia GitHub a un Forgejo propio, con issues y pull requests. Python y Git"></a>
+  <a href="https://github.com/DevOkana/llama-swap"><img src="img/fulcro.svg" width="325" alt="Fulcro, mi fork de llama-swap: reparte modelos de IA entre varias GPU. Go y Svelte"></a>
+  <a href="https://github.com/DevOkana/CalendarIA"><img src="img/calendaria.svg" width="325" alt="CalendarIA: mi semana planificada con IA en menos de 5 minutos. Python y Gemini"></a>
+  <a href="https://github.com/DevOkana/BatteryTapo"><img src="img/batterytapo.svg" width="325" alt="BatteryTapo: cuida la batería del portátil con un enchufe inteligente. Python"></a>
+  <a href="https://github.com/DevOkana/Herramienta-de-Ejecucion-y-Comparacion-de-Sentencias-SQL"><img src="img/comparador-sql.svg" width="325" alt="Comparador SQL: ejecuta un .sql y compara cada resultado. Python y MySQL"></a>
+  <a href="https://github.com/DevOkana/Monitor-de-Calidad-del-Aire-con-ESP32"><img src="img/monitor-aire.svg" width="325" alt="Monitor de aire: mide temperatura, humedad, presión y gases. C++ y ESP32"></a>
 </p>
 
 <details>
@@ -61,9 +62,9 @@ En mis pruebas, retomar una conversación baja de unos 23 segundos a menos de 6.
 ## Lo que hay en el rack
 
 <p align="center">
-  <img src="img/rack.svg" width="860" alt="Lenguajes: Python, C, C++, SQL, Java, TypeScript, Go y PHP. Sistemas: Linux, Docker, Proxmox, Traefik, WireGuard, MikroTik, Git y SQLite. IoT, IA y web: ESP32, Home Assistant, Blender, modelos de lenguaje, agentes, Angular, Spring y Svelte.">
+  <picture><source media="(max-width: 767px)" srcset="img/rack-movil.svg"><img src="img/rack.svg" width="860" alt="Con qué trabajo. Lenguajes: Python, C, C++, SQL, Java, TypeScript, Go, PHP. Sistemas: Linux, Docker, Proxmox, Traefik, WireGuard, MikroTik, Git, SQLite. IoT, IA y web: ESP32, Home Assistant, Blender, Modelos de lenguaje, Agentes de software, Angular, Spring, Svelte"></picture>
 </p>
 
 <p align="center">
-  <a href="mailto:figueredojesus@outlook.es"><img src="img/letrero.svg" width="860" alt="Letrero LED: busco puesto de backend y automatización, en remoto o en Pontevedra. Pulsa para escribirme."></a>
+  <a href="mailto:figueredojesus@outlook.es"><picture><source media="(max-width: 767px)" srcset="img/letrero-movil.svg"><img src="img/letrero.svg" width="860" alt="Letrero LED: Busco puesto: backend y automatización. En remoto o en Pontevedra. Pulsa para escribirme."></picture></a>
 </p>
